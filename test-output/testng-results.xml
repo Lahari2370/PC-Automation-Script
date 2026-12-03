@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="1" failed="2" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-20T15:48:20 IST" name="BDD Cucumber Ordered Suite" finished-at="2026-03-20T15:50:15 IST" duration-ms="115433">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.Qa.Pcat.TestRunner.DeleteRunner@f667fe]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2026-03-20T15:48:20 IST" name="Cucumber Test" finished-at="2026-03-20T15:50:15 IST" duration-ms="115433">
+      <class name="com.Qa.Pcat.TestRunner.DeleteRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:com.Qa.Pcat.TestRunner.DeleteRunner@f667fe]" started-at="2026-03-20T15:48:20 IST" name="setUpClass" finished-at="2026-03-20T15:48:21 IST" duration-ms="675" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@67683210]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.Qa.Pcat.TestRunner.DeleteRunner@f667fe]" started-at="2026-03-20T15:48:21 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-03-20T15:48:57 IST" duration-ms="36478" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify Delete Functionality in Product Catalog PEGA Desktop Application"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Delete for all 3 flows Segment , Product and Promotion"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.Qa.Pcat.TestRunner.DeleteRunner@f667fe]" started-at="2026-03-20T15:48:57 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-03-20T15:49:38 IST" duration-ms="40917" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate Promotion Details Screen"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Delete for all 3 flows Segment , Product and Promotion"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[The following asserts failed:
+Mismatch → Expected: Delete Promotion, Actual: ]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: The following asserts failed:
+Mismatch → Expected: Delete Promotion, Actual: 
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:47)
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:31)
+at com.Qa.Pcat.Hooks.Hooks.afterScenario(Hooks.java:238)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.Qa.Pcat.TestRunner.DeleteRunner@f667fe]" started-at="2026-03-20T15:49:38 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-03-20T15:50:14 IST" duration-ms="35601" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Create Product for Standalone"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Delete for all 3 flows Segment , Product and Promotion"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.ElementClickInterceptedException">
+            <message>
+              <![CDATA[element click intercepted: Element <span id="_d92jcjzcd" style="border: 4px solid orange;">...</span> is not clickable at point (98, 285). Other element would receive the click: <div data-testid=":backdrop:" opacity="1" class="sc-gswNZR dvDcYe sc-dkrFOg bzaSrV">...</div>
+  (Session info: chrome=145.0.7632.160)
+Build info: version: '4.18.0', revision: 'b6bf9de7cc*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.5'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [3e5993e013e1591aec297c18eca6bd31, clickElement {id=f.695CFEC0DC3CF8842FE6F91DE328B7E8.d.6A16F19CFF667295C896DA4AF8FA8BAC.e.110}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 145.0.7632.160, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\chani\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60792}, goog:processID: 35064, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60792/devtoo..., se:cdpVersion: 145.0.7632.160, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (3e5993e013e1591aec297c18eca6bd31)] -> xpath: //span[text()='Products']]
+Session ID: 3e5993e013e1591aec297c18eca6bd31]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <span id="_d92jcjzcd" style="border: 4px solid orange;">...</span> is not clickable at point (98, 285). Other element would receive the click: <div data-testid=":backdrop:" opacity="1" class="sc-gswNZR dvDcYe sc-dkrFOg bzaSrV">...</div>
+  (Session info: chrome=145.0.7632.160)
+Build info: version: '4.18.0', revision: 'b6bf9de7cc*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.5'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [3e5993e013e1591aec297c18eca6bd31, clickElement {id=f.695CFEC0DC3CF8842FE6F91DE328B7E8.d.6A16F19CFF667295C896DA4AF8FA8BAC.e.110}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 145.0.7632.160, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\chani\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60792}, goog:processID: 35064, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60792/devtoo..., se:cdpVersion: 145.0.7632.160, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (3e5993e013e1591aec297c18eca6bd31)] -> xpath: //span[text()='Products']]
+Session ID: 3e5993e013e1591aec297c18eca6bd31
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+at com.Qa.Pcat.Utilities.ReusableMethods.clickOnButton(ReusableMethods.java:313)
+at com.Qa.Pcat.pageobjectfiles.DeleteProduct.ClickonProductsFolder(DeleteProduct.java:45)
+at com.Qa.Pcat.Stepdefinition.DeleteProduct.the_user_click_on_product_folder(DeleteProduct.java:17)
+at ✽.the user click on ProductFolder(file:///D:/AutomationProjects/PCAutomationLatest/src/test/resources/FeatureFiles/EndToEndFlow/DeleteFlow.feature:58)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.ElementClickInterceptedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.Qa.Pcat.TestRunner.DeleteRunner@f667fe]" started-at="2026-03-20T15:50:14 IST" name="tearDownClass" finished-at="2026-03-20T15:50:15 IST" duration-ms="1551" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- com.Qa.Pcat.TestRunner.DeleteRunner -->
+    </test> <!-- Cucumber Test -->
+  </suite> <!-- BDD Cucumber Ordered Suite -->
+</testng-results>

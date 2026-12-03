@@ -1,0 +1,25 @@
+# Maven build files
+target/
+bin/
+
+# Test execution reports
+reports/
+test-output/
+
+# Extent Reports
+PcalExtentReports/
+PCatExtentReports/
+PcatHtml&PDFReports/
+PCATLogReports/
+
+# Eclipse files
+.settings/
+.classpath
+.project
+
+# IDE files
+.idea/
+*.iml
+
+# Logs
+*.log

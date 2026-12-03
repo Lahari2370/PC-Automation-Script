@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-25T15:35:55 IST" name="BDD Cucumber Ordered Suite" finished-at="2025-11-25T15:42:43 IST" duration-ms="407667">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runnerTest.SegmentRunner@2d1ef81a]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runnerTest.ProductRunner@24aed80c]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runnerTest.PromotionRunner@45c7e403]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2025-11-25T15:35:55 IST" name="Run Segment Feature" finished-at="2025-11-25T15:37:38 IST" duration-ms="102775">
+      <class name="runnerTest.SegmentRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:runnerTest.SegmentRunner@2d1ef81a]" started-at="2025-11-25T15:35:55 IST" name="setUpClass" finished-at="2025-11-25T15:35:55 IST" duration-ms="498" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@522a9876]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runnerTest.SegmentRunner@2d1ef81a]" started-at="2025-11-25T15:35:55 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-25T15:37:37 IST" duration-ms="101771" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Create Segment"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Create Segment"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:runnerTest.SegmentRunner@2d1ef81a]" started-at="2025-11-25T15:37:37 IST" name="tearDownClass" finished-at="2025-11-25T15:37:38 IST" duration-ms="471" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- runnerTest.SegmentRunner -->
+    </test> <!-- Run Segment Feature -->
+    <test started-at="2025-11-25T15:37:38 IST" name="Run Product Feature" finished-at="2025-11-25T15:40:10 IST" duration-ms="152323">
+      <class name="runnerTest.ProductRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:runnerTest.ProductRunner@24aed80c]" started-at="2025-11-25T15:37:38 IST" name="setUpClass" finished-at="2025-11-25T15:37:38 IST" duration-ms="23" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@794ffe22]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runnerTest.ProductRunner@24aed80c]" started-at="2025-11-25T15:37:38 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-25T15:40:10 IST" duration-ms="152138" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Create Product for Standalone"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Create Standalone Product"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:runnerTest.ProductRunner@24aed80c]" started-at="2025-11-25T15:40:10 IST" name="tearDownClass" finished-at="2025-11-25T15:40:10 IST" duration-ms="160" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- runnerTest.ProductRunner -->
+    </test> <!-- Run Product Feature -->
+    <test started-at="2025-11-25T15:40:10 IST" name="Run Promotion Feature" finished-at="2025-11-25T15:42:43 IST" duration-ms="152540">
+      <class name="runnerTest.PromotionRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:runnerTest.PromotionRunner@45c7e403]" started-at="2025-11-25T15:40:10 IST" name="setUpClass" finished-at="2025-11-25T15:40:10 IST" duration-ms="28" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@2da16d31]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runnerTest.PromotionRunner@45c7e403]" started-at="2025-11-25T15:40:10 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-25T15:42:43 IST" duration-ms="152408" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Create Promotion"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Create Promotion"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:runnerTest.PromotionRunner@45c7e403]" started-at="2025-11-25T15:42:43 IST" name="tearDownClass" finished-at="2025-11-25T15:42:43 IST" duration-ms="102" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- runnerTest.PromotionRunner -->
+    </test> <!-- Run Promotion Feature -->
+  </suite> <!-- BDD Cucumber Ordered Suite -->
+</testng-results>

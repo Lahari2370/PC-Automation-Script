@@ -1,0 +1,35 @@
+@AvailabilityScreenSTP
+@Regression
+Feature: Availability Screen for Standalone Product
+  As a user, I want to create a standalone product with all required details.
+ 
+
+ 
+  Scenario Outline: Availability Screen validation for Standalone Product
+    Given the user navigates to the application URL
+  	When the user enters valid login credentials
+ 	And clicks on the login button
+  	Then the homepage title "Product Catalog" should be displayed
+  	And the User click on + icon
+    And the user click on Create Product in Home Page
+    And the user should navigate to "Product Details" Product details screen
+    And the user select the All companies checkbox in Product details screen
+    And the user select the All Service Type Classes checkbox in Product details screen
+    And the user select the All Customer Interaction Type checkbox in product details screen
+    #And the user select Customer Interaction Type <Customer Interaction Type> from the dropdown of Customer Interaction Type in product details page
+    And the user select the Standalone Product checkbox in product details page
+    And the user enter Product Short Description <ProductShortDescription> in product details screen
+    And the user enter Product Name <ProductName> in product details screen
+    And the user enter Product Category <ProductCategory> in product details screen
+    And the user enter Product Description <ProductDescription> in product details screen
+    And the user enter Min Network Speed <MinNetworkSpeed> in product details screen
+    And the user enter Legacy ID <LegacyID> in product details screen
+    And the user enter Partner ID <PartnerID> in product details screen
+    And the user click on next button
+    And the user should navigate to "Availability" Availability screen 
+    And the user select segment <Segment> from segments dropdown in Availability screen 
+    And the user clicks on the logout icon
+    
+    Examples:
+        |Segment           | ProductShortDescription| ProductName  | ProductCategory | ProductDescription | MinNetworkSpeed | LegacyID | PartnerID |
+        |SegmentAuto       |Example Description     | ProductAuto  | Internet        | Test Product       | 1000           |Legacy123  | Partner123 |

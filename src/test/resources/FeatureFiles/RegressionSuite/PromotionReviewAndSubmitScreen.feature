@@ -1,0 +1,50 @@
+@ReviewndSubmitScreenOfPromotion
+@Regression
+@Promotion
+Feature: Reveiw and submit Screen of Promotion
+  As a user, I want to create a Promotion.
+
+  Scenario Outline: validate Review and submit screen of Promotion
+ 	Then the homepage title "Product Catalog" should be displayed
+ 	And the User click on + icon
+    And the user click on Create Promotion in Home Page
+    And the user should navigate to Promotion Details "Promotion Details" screen
+    And the user click the All companies checkbox in Promotion Details Page
+    And the user click the All Service Type Classes checkbox in Promotion Details Page
+    And the user click the All Customer Interaction Type value from Active dropdown in Promotion Details Page
+    And the user click the All Product Types checkbox in Promotion Details Page
+    And the user enter promotion name in <PromotionName> name field in Promotion Details Page
+    #And the user enter start date in calander field in Promotion Details Page
+    #And the user enter end date in calander filed in Promotion Details Page
+    #And the user select release value<release value> from release dropdown in Promotion Details Page
+    And the user enter the value into <PromotionShortDescription> promotion short description field in Promotion Details Page
+    And the user enter <DisplayPriority> in display priority field in Promotion Details Page
+    And the user enter the value into <CartPriority> cart priority field in Promotion Details Page
+    And the user select Promotion type from <PromotionType> promotion type dropdown in Promotion Details Page
+    And the user enter the value into <LegacyID> legacy id field in Promotion Details Page
+    And the user enable all channels checkbox in Promotion Details Page
+    And the user click on next button
+    And the user should navigate to "Applies To" Applies To screen
+    And the user select <ProductName> product name from product dropdown in Applies To screen
+    And the user click on next button
+    And the user should navigate to "Dependencies" Dependencies screen
+    And the user enable no product dependency checkbox
+    And the user click on next button
+    And the user should navigate to "Segments" Segments screen
+    And the user select <Segment> segment value from applies to the segments dropdown
+    And the user click on next button
+    And the user should navigate to "Promotion Data Override" Promotion Data Override
+    And the user click on "Add Offer Data Override" Add Offer Data Override button
+    And the user select <Type> Type from Type Dropdown
+    And the user Enter <Priority> Priority from OverrideSession
+    And the user select <Field> Field from Field Dropdown
+    And the user Enter <Value> in Value Field
+    And the user select <Segment> segment value from Override Session
+    And the user click on Submit button
+    And the user click on go to review button in define promotion page
+    And the user should navigate to "Review & Submit" Review and Submit screen
+    
+     Examples:
+     | PromotionName  |ProductName  |Segment      |PromotionType| PromotionShortDescription   |DisplayPriority |CartPriority  |LegacyID|Type     | Field     | Value    |SegmentName   | Priority  | 
+     | PromotionQaAuto|ProductQaAuto|SegmentQaAuto| Included    | Promotion_Short_Description |       23       |      25      | 12     |Override |Legacy ID  | Testdata |SegmentQaAuto |     2     |
+  

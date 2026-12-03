@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="BDD Cucumber Ordered Suite" verbose="1" parallel="false">
+		
+<!-- Register Listeners -->
+  <listeners>
+    <listener class-name="com.Qa.Pcat.Listeners.TestNGListeners"/>
+  </listeners>
+
+  <!-- Define the Test -->
+  <test name="Cucumber Test">	
+    <classes>
+      <class name="com.Qa.Pcat.TestRunner.DeleteRunner"/>
+    </classes>
+  </test>
+  
+    <!-- First: Run Segment -->
+    <!-- <test name="Run Segment Feature">
+        <classes>
+            <class name="runnerTest.SegmentRunner"/>
+        </classes>	
+    </test> -->
+
+    <!-- Second: Run Product -->
+    <!-- <test name="Run Product Feature">
+        <classes>
+            <class name="runnerTest.ProductRunner"/>
+        </classes>
+    </test> -->
+
+    <!-- Third: Run Promotion -->
+    <!-- <test name="Run Promotion Feature">
+        <classes>
+            <class name="runnerTest.PromotionRunner"/>
+        </classes>
+    </test> -->
+</suite>
+			
